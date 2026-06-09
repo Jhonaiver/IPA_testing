@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "298634879646",
+    "project_id": "timbre-automatico-4121e",
+    "storage_bucket": "timbre-automatico-4121e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:298634879646:android:170b6845a702253933918f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmV_272cWvw_IHNd4InGAnG5BVRMrTk-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
